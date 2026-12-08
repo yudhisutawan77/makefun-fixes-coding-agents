@@ -1,5 +1,6 @@
 # One Sentence That Fixes Coding Agents
 
+[![make.fun · u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b.svg)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
 [![Rank](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/yudhisutawan77/makefun-fixes-coding-agents/rank.svg)](https://make.fun)
 [![Reward](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/yudhisutawan77/makefun-fixes-coding-agents/reward.svg)](https://make.fun)
 [![Score](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/yudhisutawan77/makefun-fixes-coding-agents/score.svg)](https://make.fun)
